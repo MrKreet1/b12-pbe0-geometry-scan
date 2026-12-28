@@ -214,7 +214,7 @@ Number of vibrational modes parsed: 30
 
 ## Приложение E. GitHub-репозиторий
 
-`https://github.com/MrKreet1/B12_ORCA_workflow`
+`https://github.com/MrKreet1/b12-pbe0-geometry-scan`
 
 ## Приложение F. Команды запуска
 
