@@ -1,4 +1,12 @@
+<div align="center">
+
 # Кластер B12 в ORCA 6.1: перебор стартовых геометрий на PBE0-D3BJ/def2-SVP
+
+![ORCA 6.1](https://img.shields.io/badge/ORCA-6.1-1f6feb?style=flat-square) ![PBE0-D3BJ/def2-SVP](https://img.shields.io/badge/PBE0--D3BJ%2Fdef2--SVP-8250df?style=flat-square) ![Python 3](https://img.shields.io/badge/Python-3-3776AB?style=flat-square&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) ![статус: предварительный результат](https://img.shields.io/badge/%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81-%D0%BF%D1%80%D0%B5%D0%B4%D0%B2%D0%B0%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%80%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82-bf8700?style=flat-square)
+
+[Результаты](#результаты) · [Что в репозитории](#что-в-репозитории) · [Как повторить](#как-повторить) · [Ограничения](#ограничения)
+
+</div>
 
 Скрипты и результаты поиска устойчивых структур нейтрального кластера B12. Стартовые геометрии 13 типов (объёмные, планарные и квазипланарная) оптимизируются в ORCA 6.1 на уровне `PBE0-D3BJ/def2-SVP` с расчётом частот. Для каждой геометрии перебираются начальные расстояния `d = 2.0, 2.5, 3.0, 3.5, 4.0, 4.5, 5.0 A` и мультиплетности `M = 1, 3, 5`.
 
